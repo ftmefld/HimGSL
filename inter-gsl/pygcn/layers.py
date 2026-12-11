@@ -135,14 +135,27 @@ class adjcentmatrix(Module):
         inter_put1 = torch.mm(input, self.weight1)
         inter_put2 = torch.mm(input, self.weight2)
         inter_put3 = torch.mm(input, self.weight3)
-        j=0
-        adjacent = zero_matrix.cuda
+        adjacent = torch.zeros(
+            self.n_samples,
+            self.n_samples,
+            device=input.device,
+            dtype=input.dtype
+        )
+
         for i in range(self.n_head):
-            input1 = inter_put1[:,j:j+self.out_features]
-            input2 = inter_put2[:,j:j+self.out_features]
-            adjacent = + consinesimilar(input1, input2)
-            j = j + self.out_features
-        
+            start = i * self.out_features
+            end = start + self.out_features
+
+            input1 = inter_put1[:, start:end]
+            input2 = inter_put2[:, start:end]
+
+            head_similarity = consinesimilar(input1, input2)
+
+            adjacent = adjacent + head_similarity
+
+        adjacent = adjacent / self.n_head
+
+        adjacent = torch.clamp(adjacent, min=0.0)
 
         attention1 = torch.where(adjacent > self.epsilon, adjacent, zero_matrix)
 

@@ -1,0 +1,203 @@
+Training logs: C:\Users\LEGION\data_projects\GCN-SA-main\GCN-SA-main\gcnsa_hgnn\git-gcnsa-hgnn-fusion\training_logs\transductive\bace_S42_SP123_008qfmho
+Using device: cuda | Seed: 42 | Split Seed: 123 | WD: 0.15
+
+[1] Loading GCNSA Inter-Molecular Graph...
+[load_data] total nodes read: 1513
+[load_data] sample node→labels:
+   node 0 → [1.0]
+   node 1 → [1.0]
+   node 2 → [1.0]
+   node 3 → [1.0]
+   node 4 → [1.0]
+   node 5 → [1.0]
+   node 6 → [1.0]
+   node 7 → [1.0]
+   node 8 → [1.0]
+   node 9 → [1.0]
+[load_data] label matrix shape will be: (1513, 1)
+
+[1.5] Loading Secondary Fingerprints for FPN from 'C:\Users\LEGION\data_projects\GCN-SA-main\GCN-SA-main\gcnsa_hgnn\git-gcnsa-hgnn-fusion\git-hgnn\dataset\bace_3d_rdkit_features.txt'...
+   ➤ Normalizing RDKit 2D+3D Features to prevent NaN...
+
+[2] Loading HGNN Molecular Hierarchical Graphs...
+
+[3] Initializing Models...
+   ➤ Loading weights for GCNSA...
+   ➤ Loading weights for HGNN...
+
+==================================================
+🚀 STAGE 1: Training FPN and Gated-Bilinear Fusion (Graphs Frozen)
+==================================================
+S1-Epoch 001 | LR: 1.00e-04 | Loss: 0.2042 | Val AUC: 0.6988
+S1-Epoch 002 | LR: 1.00e-04 | Loss: 0.1934 | Val AUC: 0.7129
+S1-Epoch 003 | LR: 1.00e-04 | Loss: 0.1747 | Val AUC: 0.7293
+S1-Epoch 004 | LR: 1.00e-04 | Loss: 0.1790 | Val AUC: 0.7527
+S1-Epoch 005 | LR: 1.00e-04 | Loss: 0.1835 | Val AUC: 0.7630
+S1-Epoch 006 | LR: 1.00e-04 | Loss: 0.1934 | Val AUC: 0.7336
+S1-Epoch 007 | LR: 1.00e-04 | Loss: 0.1989 | Val AUC: 0.7478
+S1-Epoch 008 | LR: 1.00e-04 | Loss: 0.1695 | Val AUC: 0.7517
+S1-Epoch 009 | LR: 1.00e-04 | Loss: 0.1730 | Val AUC: 0.7288
+S1-Epoch 010 | LR: 1.00e-04 | Loss: 0.1628 | Val AUC: 0.7292
+S1-Epoch 011 | LR: 1.00e-04 | Loss: 0.1577 | Val AUC: 0.7373
+S1-Epoch 012 | LR: 1.00e-04 | Loss: 0.1645 | Val AUC: 0.7380
+S1-Epoch 013 | LR: 1.00e-04 | Loss: 0.1764 | Val AUC: 0.8023
+S1-Epoch 014 | LR: 1.00e-04 | Loss: 0.1743 | Val AUC: 0.7579
+S1-Epoch 015 | LR: 1.00e-04 | Loss: 0.1605 | Val AUC: 0.7745
+S1-Epoch 016 | LR: 1.00e-04 | Loss: 0.1506 | Val AUC: 0.7807
+S1-Epoch 017 | LR: 1.00e-04 | Loss: 0.1700 | Val AUC: 0.7840
+S1-Epoch 018 | LR: 1.00e-04 | Loss: 0.1706 | Val AUC: 0.8304
+S1-Epoch 019 | LR: 1.00e-04 | Loss: 0.1697 | Val AUC: 0.7871
+S1-Epoch 020 | LR: 1.00e-04 | Loss: 0.1572 | Val AUC: 0.7929
+S1-Epoch 021 | LR: 1.00e-04 | Loss: 0.1371 | Val AUC: 0.7857
+S1-Epoch 022 | LR: 1.00e-04 | Loss: 0.1598 | Val AUC: 0.8110
+S1-Epoch 023 | LR: 1.00e-04 | Loss: 0.1371 | Val AUC: 0.8092
+S1-Epoch 024 | LR: 1.00e-04 | Loss: 0.1366 | Val AUC: 0.8209
+S1-Epoch 025 | LR: 1.00e-04 | Loss: 0.1431 | Val AUC: 0.8585
+S1-Epoch 026 | LR: 1.00e-04 | Loss: 0.1642 | Val AUC: 0.8199
+S1-Epoch 027 | LR: 1.00e-04 | Loss: 0.1542 | Val AUC: 0.8334
+S1-Epoch 028 | LR: 1.00e-04 | Loss: 0.1210 | Val AUC: 0.8081
+S1-Epoch 029 | LR: 1.00e-04 | Loss: 0.1148 | Val AUC: 0.8141
+S1-Epoch 030 | LR: 1.00e-04 | Loss: 0.1059 | Val AUC: 0.8486
+S1-Epoch 031 | LR: 1.00e-04 | Loss: 0.1100 | Val AUC: 0.8555
+S1-Epoch 032 | LR: 1.00e-04 | Loss: 0.1116 | Val AUC: 0.8316
+S1-Epoch 033 | LR: 1.00e-04 | Loss: 0.1278 | Val AUC: 0.8754
+S1-Epoch 034 | LR: 1.00e-04 | Loss: 0.1153 | Val AUC: 0.8116
+S1-Epoch 035 | LR: 1.00e-04 | Loss: 0.1261 | Val AUC: 0.8168
+S1-Epoch 036 | LR: 1.00e-04 | Loss: 0.1147 | Val AUC: 0.8308
+S1-Epoch 037 | LR: 1.00e-04 | Loss: 0.1106 | Val AUC: 0.8482
+S1-Epoch 038 | LR: 1.00e-04 | Loss: 0.1118 | Val AUC: 0.8314
+S1-Epoch 039 | LR: 1.00e-04 | Loss: 0.1146 | Val AUC: 0.8387
+S1-Epoch 040 | LR: 1.00e-04 | Loss: 0.0993 | Val AUC: 0.8492
+S1-Epoch 041 | LR: 1.00e-04 | Loss: 0.1055 | Val AUC: 0.8855
+S1-Epoch 042 | LR: 1.00e-04 | Loss: 0.0978 | Val AUC: 0.8468
+S1-Epoch 043 | LR: 1.00e-04 | Loss: 0.1007 | Val AUC: 0.8585
+S1-Epoch 044 | LR: 1.00e-04 | Loss: 0.0996 | Val AUC: 0.8686
+S1-Epoch 045 | LR: 1.00e-04 | Loss: 0.0999 | Val AUC: 0.8916
+S1-Epoch 046 | LR: 1.00e-04 | Loss: 0.1053 | Val AUC: 0.8707
+S1-Epoch 047 | LR: 1.00e-04 | Loss: 0.0946 | Val AUC: 0.8664
+S1-Epoch 048 | LR: 1.00e-04 | Loss: 0.0767 | Val AUC: 0.8680
+S1-Epoch 049 | LR: 1.00e-04 | Loss: 0.0775 | Val AUC: 0.8952
+S1-Epoch 050 | LR: 1.00e-04 | Loss: 0.0787 | Val AUC: 0.8709
+S1-Epoch 051 | LR: 1.00e-04 | Loss: 0.0749 | Val AUC: 0.8833
+S1-Epoch 052 | LR: 1.00e-04 | Loss: 0.0863 | Val AUC: 0.8769
+S1-Epoch 053 | LR: 1.00e-04 | Loss: 0.1070 | Val AUC: 0.8771
+S1-Epoch 054 | LR: 1.00e-04 | Loss: 0.1010 | Val AUC: 0.8672
+S1-Epoch 055 | LR: 1.00e-04 | Loss: 0.0915 | Val AUC: 0.8989
+S1-Epoch 056 | LR: 1.00e-04 | Loss: 0.0857 | Val AUC: 0.8742
+S1-Epoch 057 | LR: 1.00e-04 | Loss: 0.0927 | Val AUC: 0.8848
+S1-Epoch 058 | LR: 1.00e-04 | Loss: 0.0933 | Val AUC: 0.8897
+S1-Epoch 059 | LR: 1.00e-04 | Loss: 0.0940 | Val AUC: 0.8995
+S1-Epoch 060 | LR: 1.00e-04 | Loss: 0.0844 | Val AUC: 0.8951
+S1-Epoch 061 | LR: 1.00e-04 | Loss: 0.0813 | Val AUC: 0.8881
+S1-Epoch 062 | LR: 1.00e-04 | Loss: 0.0807 | Val AUC: 0.8736
+S1-Epoch 063 | LR: 1.00e-04 | Loss: 0.0911 | Val AUC: 0.8826
+S1-Epoch 064 | LR: 1.00e-04 | Loss: 0.0839 | Val AUC: 0.9003
+S1-Epoch 065 | LR: 1.00e-04 | Loss: 0.0704 | Val AUC: 0.8702
+S1-Epoch 066 | LR: 1.00e-04 | Loss: 0.0807 | Val AUC: 0.8733
+S1-Epoch 067 | LR: 1.00e-04 | Loss: 0.0683 | Val AUC: 0.8754
+S1-Epoch 068 | LR: 1.00e-04 | Loss: 0.0601 | Val AUC: 0.8837
+S1-Epoch 069 | LR: 1.00e-04 | Loss: 0.0640 | Val AUC: 0.9006
+S1-Epoch 070 | LR: 1.00e-04 | Loss: 0.0684 | Val AUC: 0.8838
+S1-Epoch 071 | LR: 1.00e-04 | Loss: 0.0657 | Val AUC: 0.8831
+S1-Epoch 072 | LR: 1.00e-04 | Loss: 0.0679 | Val AUC: 0.8986
+S1-Epoch 073 | LR: 1.00e-04 | Loss: 0.0687 | Val AUC: 0.8902
+S1-Epoch 074 | LR: 1.00e-04 | Loss: 0.0698 | Val AUC: 0.9007
+S1-Epoch 075 | LR: 1.00e-04 | Loss: 0.0653 | Val AUC: 0.8865
+S1-Epoch 076 | LR: 1.00e-04 | Loss: 0.0561 | Val AUC: 0.9000
+S1-Epoch 077 | LR: 1.00e-04 | Loss: 0.0563 | Val AUC: 0.8969
+S1-Epoch 078 | LR: 1.00e-04 | Loss: 0.0459 | Val AUC: 0.8992
+S1-Epoch 079 | LR: 1.00e-04 | Loss: 0.0456 | Val AUC: 0.8933
+S1-Epoch 080 | LR: 1.00e-04 | Loss: 0.0487 | Val AUC: 0.8806
+S1-Epoch 081 | LR: 1.00e-04 | Loss: 0.0482 | Val AUC: 0.9005
+S1-Epoch 082 | LR: 1.00e-04 | Loss: 0.0513 | Val AUC: 0.9008
+S1-Epoch 083 | LR: 1.00e-04 | Loss: 0.0474 | Val AUC: 0.8976
+S1-Epoch 084 | LR: 1.00e-04 | Loss: 0.0466 | Val AUC: 0.8995
+S1-Epoch 085 | LR: 1.00e-04 | Loss: 0.0448 | Val AUC: 0.8961
+S1-Epoch 086 | LR: 1.00e-04 | Loss: 0.0477 | Val AUC: 0.8924
+S1-Epoch 087 | LR: 1.00e-04 | Loss: 0.0447 | Val AUC: 0.8957
+S1-Epoch 088 | LR: 1.00e-04 | Loss: 0.0406 | Val AUC: 0.8979
+S1-Epoch 089 | LR: 1.00e-04 | Loss: 0.0418 | Val AUC: 0.8940
+S1-Epoch 090 | LR: 1.00e-04 | Loss: 0.0394 | Val AUC: 0.8957
+S1-Epoch 091 | LR: 1.00e-04 | Loss: 0.0433 | Val AUC: 0.8925
+S1-Epoch 092 | LR: 1.00e-04 | Loss: 0.0407 | Val AUC: 0.8934
+S1-Epoch 093 | LR: 1.00e-04 | Loss: 0.0395 | Val AUC: 0.8961
+S1-Epoch 094 | LR: 1.00e-04 | Loss: 0.0400 | Val AUC: 0.8981
+S1-Epoch 095 | LR: 1.00e-04 | Loss: 0.0393 | Val AUC: 0.8984
+S1-Epoch 096 | LR: 1.00e-04 | Loss: 0.0425 | Val AUC: 0.8960
+S1-Epoch 097 | LR: 1.00e-04 | Loss: 0.0377 | Val AUC: 0.8937
+S1-Epoch 098 | LR: 5.00e-05 | Loss: 0.0318 | Val AUC: 0.8876
+S1-Epoch 099 | LR: 5.00e-05 | Loss: 0.0301 | Val AUC: 0.8931
+S1-Epoch 100 | LR: 5.00e-05 | Loss: 0.0290 | Val AUC: 0.9006
+S1-Epoch 101 | LR: 5.00e-05 | Loss: 0.0251 | Val AUC: 0.8942
+S1-Epoch 102 | LR: 5.00e-05 | Loss: 0.0245 | Val AUC: 0.8927
+S1-Epoch 103 | LR: 5.00e-05 | Loss: 0.0273 | Val AUC: 0.8944
+S1-Epoch 104 | LR: 5.00e-05 | Loss: 0.0235 | Val AUC: 0.8931
+S1-Epoch 105 | LR: 5.00e-05 | Loss: 0.0208 | Val AUC: 0.8951
+S1-Epoch 106 | LR: 5.00e-05 | Loss: 0.0215 | Val AUC: 0.8902
+S1-Epoch 107 | LR: 5.00e-05 | Loss: 0.0190 | Val AUC: 0.8901
+S1-Epoch 108 | LR: 5.00e-05 | Loss: 0.0189 | Val AUC: 0.8910
+S1-Epoch 109 | LR: 5.00e-05 | Loss: 0.0190 | Val AUC: 0.8927
+S1-Epoch 110 | LR: 5.00e-05 | Loss: 0.0157 | Val AUC: 0.8936
+S1-Epoch 111 | LR: 5.00e-05 | Loss: 0.0169 | Val AUC: 0.8929
+S1-Epoch 112 | LR: 5.00e-05 | Loss: 0.0172 | Val AUC: 0.8908
+
+🛑 Early Stopping Triggered! No improvement in Val AUC for 30 epochs.
+   ➤ Moving to Stage 2...
+
+   ➤ Loading the BEST weights from Stage 1 before Unfreezing...
+
+==================================================
+🚀 STAGE 2: UNFREEZE ALL MODULES - Fine-Tuning with Small LR (5e-06)
+==================================================
+S2-Epoch 001 | LR: 5.00e-06 | Loss: 0.1164 | Val AUC: 0.8969
+S2-Epoch 002 | LR: 5.00e-06 | Loss: 0.1048 | Val AUC: 0.8984
+S2-Epoch 003 | LR: 5.00e-06 | Loss: 0.0941 | Val AUC: 0.8963
+S2-Epoch 004 | LR: 5.00e-06 | Loss: 0.1034 | Val AUC: 0.9091
+S2-Epoch 005 | LR: 5.00e-06 | Loss: 0.1164 | Val AUC: 0.8975
+S2-Epoch 006 | LR: 5.00e-06 | Loss: 0.0966 | Val AUC: 0.9019
+S2-Epoch 007 | LR: 5.00e-06 | Loss: 0.1173 | Val AUC: 0.9008
+S2-Epoch 008 | LR: 5.00e-06 | Loss: 0.0785 | Val AUC: 0.9118
+S2-Epoch 009 | LR: 5.00e-06 | Loss: 0.0954 | Val AUC: 0.9055
+S2-Epoch 010 | LR: 5.00e-06 | Loss: 0.1287 | Val AUC: 0.9094
+S2-Epoch 011 | LR: 5.00e-06 | Loss: 0.1081 | Val AUC: 0.9127
+S2-Epoch 012 | LR: 5.00e-06 | Loss: 0.1463 | Val AUC: 0.9126
+S2-Epoch 013 | LR: 5.00e-06 | Loss: 0.1290 | Val AUC: 0.9019
+S2-Epoch 014 | LR: 5.00e-06 | Loss: 0.1156 | Val AUC: 0.9116
+S2-Epoch 015 | LR: 5.00e-06 | Loss: 0.1107 | Val AUC: 0.9130
+S2-Epoch 016 | LR: 5.00e-06 | Loss: 0.1097 | Val AUC: 0.9079
+S2-Epoch 017 | LR: 5.00e-06 | Loss: 0.1032 | Val AUC: 0.9133
+S2-Epoch 018 | LR: 5.00e-06 | Loss: 0.1313 | Val AUC: 0.9124
+S2-Epoch 019 | LR: 5.00e-06 | Loss: 0.1318 | Val AUC: 0.9096
+S2-Epoch 020 | LR: 5.00e-06 | Loss: 0.1231 | Val AUC: 0.9097
+S2-Epoch 021 | LR: 5.00e-06 | Loss: 0.1201 | Val AUC: 0.9097
+S2-Epoch 022 | LR: 5.00e-06 | Loss: 0.1029 | Val AUC: 0.9127
+S2-Epoch 023 | LR: 5.00e-06 | Loss: 0.1142 | Val AUC: 0.9119
+S2-Epoch 024 | LR: 5.00e-06 | Loss: 0.0875 | Val AUC: 0.9074
+S2-Epoch 025 | LR: 5.00e-06 | Loss: 0.1271 | Val AUC: 0.9106
+S2-Epoch 026 | LR: 2.50e-06 | Loss: 0.1209 | Val AUC: 0.9123
+S2-Epoch 027 | LR: 2.50e-06 | Loss: 0.1165 | Val AUC: 0.9095
+S2-Epoch 028 | LR: 2.50e-06 | Loss: 0.1164 | Val AUC: 0.9099
+S2-Epoch 029 | LR: 2.50e-06 | Loss: 0.1074 | Val AUC: 0.9073
+S2-Epoch 030 | LR: 2.50e-06 | Loss: 0.1360 | Val AUC: 0.9084
+S2-Epoch 031 | LR: 2.50e-06 | Loss: 0.1210 | Val AUC: 0.9057
+S2-Epoch 032 | LR: 2.50e-06 | Loss: 0.1264 | Val AUC: 0.9047
+S2-Epoch 033 | LR: 2.50e-06 | Loss: 0.1169 | Val AUC: 0.9059
+S2-Epoch 034 | LR: 2.50e-06 | Loss: 0.1243 | Val AUC: 0.9031
+S2-Epoch 035 | LR: 1.25e-06 | Loss: 0.1179 | Val AUC: 0.9031
+S2-Epoch 036 | LR: 1.25e-06 | Loss: 0.0964 | Val AUC: 0.9083
+S2-Epoch 037 | LR: 1.25e-06 | Loss: 0.1019 | Val AUC: 0.9055
+
+🛑 Early Stopping Triggered! No improvement in Val AUC for 20 epochs.
+   ➤ Ending Training...
+
+============================================================
+🎯 Optimization Finished!
+✅ BEST MODEL (By Validation AUC — Selected Stage: S2, Epoch 17):
+   ➤ Stage 1 Best Val AUC : 0.9008 (Epoch 82)
+   ➤ Stage 2 Best Val AUC : 0.9133 (Epoch 17)
+   ➤ Final Validation AUC : 0.9133
+   ➤ Test AUC             : 0.9212
+   ➤ Test PR-AUC          : 0.8962
+   ➤ Test F1              : 0.8407
+============================================================
+Logs saved to: C:\Users\LEGION\data_projects\GCN-SA-main\GCN-SA-main\gcnsa_hgnn\git-gcnsa-hgnn-fusion\training_logs\transductive\bace_S42_SP123_008qfmho

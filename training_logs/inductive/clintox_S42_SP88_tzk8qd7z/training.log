@@ -1,0 +1,110 @@
+Training logs: C:\Users\LEGION\data_projects\GCN-SA-main\GCN-SA-main\gcnsa_hgnn\git-gcnsa-hgnn-fusion\training_logs\inductive\clintox_S42_SP88_tzk8qd7z
+Using device: cuda | Seed: 42 | Split Seed: 88 | WD: 0.05
+
+[1] Loading GCNSA Inter-Molecular Graph...
+[load_data] total nodes read: 1471
+[load_data] sample node→labels:
+   node 0 → [1.0, 0.0]
+   node 1 → [1.0, 0.0]
+   node 2 → [1.0, 0.0]
+   node 3 → [1.0, 0.0]
+   node 4 → [1.0, 0.0]
+   node 5 → [1.0, 0.0]
+   node 6 → [1.0, 0.0]
+   node 7 → [1.0, 0.0]
+   node 8 → [1.0, 0.0]
+   node 9 → [1.0, 0.0]
+[load_data] label matrix shape will be: (1471, 2)
+
+[1.5] Loading Secondary Fingerprints for FPN from 'C:\Users\LEGION\data_projects\GCN-SA-main\GCN-SA-main\gcnsa_hgnn\git-gcnsa-hgnn-fusion\git-hgnn\dataset\clintox_3d_rdkit_features.txt'...
+   ➤ Normalizing RDKit 2D+3D Features to prevent NaN...
+
+[2] Loading HGNN Molecular Hierarchical Graphs...
+
+[3] Initializing Models...
+   ➤ Loading weights for GCNSA...
+   ➤ Loading weights for HGNN...
+
+==================================================
+🚀 STAGE 1: Training FPN and Gated-Bilinear Fusion (Graphs Frozen)
+==================================================
+S1-Epoch 001 | LR: 5.00e-04 | Loss: 0.1561 | Val AUC: 0.7336
+S1-Epoch 002 | LR: 5.00e-04 | Loss: 0.1520 | Val AUC: 0.7690
+S1-Epoch 003 | LR: 5.00e-04 | Loss: 0.1438 | Val AUC: 0.8284
+S1-Epoch 004 | LR: 5.00e-04 | Loss: 0.1334 | Val AUC: 0.8469
+S1-Epoch 005 | LR: 5.00e-04 | Loss: 0.1266 | Val AUC: 0.8609
+S1-Epoch 006 | LR: 5.00e-04 | Loss: 0.1150 | Val AUC: 0.9012
+S1-Epoch 007 | LR: 5.00e-04 | Loss: 0.1034 | Val AUC: 0.8830
+S1-Epoch 008 | LR: 5.00e-04 | Loss: 0.0918 | Val AUC: 0.9000
+S1-Epoch 009 | LR: 5.00e-04 | Loss: 0.0890 | Val AUC: 0.9212
+S1-Epoch 010 | LR: 5.00e-04 | Loss: 0.0940 | Val AUC: 0.8989
+S1-Epoch 011 | LR: 5.00e-04 | Loss: 0.0908 | Val AUC: 0.9414
+S1-Epoch 012 | LR: 5.00e-04 | Loss: 0.0929 | Val AUC: 0.9468
+S1-Epoch 013 | LR: 5.00e-04 | Loss: 0.1099 | Val AUC: 0.9553
+S1-Epoch 014 | LR: 5.00e-04 | Loss: 0.0976 | Val AUC: 0.9641
+S1-Epoch 015 | LR: 5.00e-04 | Loss: 0.0851 | Val AUC: 0.9766
+S1-Epoch 016 | LR: 5.00e-04 | Loss: 0.0777 | Val AUC: 0.9708
+S1-Epoch 017 | LR: 5.00e-04 | Loss: 0.0790 | Val AUC: 0.9671
+S1-Epoch 018 | LR: 5.00e-04 | Loss: 0.0573 | Val AUC: 0.9692
+S1-Epoch 019 | LR: 5.00e-04 | Loss: 0.0618 | Val AUC: 0.9637
+S1-Epoch 020 | LR: 5.00e-04 | Loss: 0.0547 | Val AUC: 0.9843
+S1-Epoch 021 | LR: 5.00e-04 | Loss: 0.0556 | Val AUC: 0.9868
+S1-Epoch 022 | LR: 5.00e-04 | Loss: 0.0499 | Val AUC: 0.9848
+S1-Epoch 023 | LR: 5.00e-04 | Loss: 0.0507 | Val AUC: 0.9734
+S1-Epoch 024 | LR: 5.00e-04 | Loss: 0.0481 | Val AUC: 0.9612
+S1-Epoch 025 | LR: 5.00e-04 | Loss: 0.0514 | Val AUC: 0.9776
+S1-Epoch 026 | LR: 5.00e-04 | Loss: 0.0555 | Val AUC: 0.9844
+S1-Epoch 027 | LR: 5.00e-04 | Loss: 0.0502 | Val AUC: 0.9852
+S1-Epoch 028 | LR: 5.00e-04 | Loss: 0.0439 | Val AUC: 0.9808
+S1-Epoch 029 | LR: 5.00e-04 | Loss: 0.0332 | Val AUC: 0.9821
+S1-Epoch 030 | LR: 5.00e-04 | Loss: 0.0385 | Val AUC: 0.9814
+S1-Epoch 031 | LR: 5.00e-04 | Loss: 0.0409 | Val AUC: 0.9654
+S1-Epoch 032 | LR: 5.00e-04 | Loss: 0.0377 | Val AUC: 0.9822
+S1-Epoch 033 | LR: 5.00e-04 | Loss: 0.0270 | Val AUC: 0.9675
+S1-Epoch 034 | LR: 5.00e-04 | Loss: 0.0276 | Val AUC: 0.9759
+S1-Epoch 035 | LR: 5.00e-04 | Loss: 0.0221 | Val AUC: 0.9846
+S1-Epoch 036 | LR: 5.00e-04 | Loss: 0.0214 | Val AUC: 0.9780
+S1-Epoch 037 | LR: 2.50e-04 | Loss: 0.0204 | Val AUC: 0.9753
+S1-Epoch 038 | LR: 2.50e-04 | Loss: 0.0162 | Val AUC: 0.9860
+S1-Epoch 039 | LR: 2.50e-04 | Loss: 0.0167 | Val AUC: 0.9835
+S1-Epoch 040 | LR: 2.50e-04 | Loss: 0.0149 | Val AUC: 0.9815
+S1-Epoch 041 | LR: 2.50e-04 | Loss: 0.0121 | Val AUC: 0.9695
+
+🛑 Early Stopping Triggered! No improvement in Val AUC for 20 epochs.
+   ➤ Moving to Stage 2...
+
+   ➤ Loading the BEST weights from Stage 1 before Unfreezing...
+
+==================================================
+🚀 STAGE 2: UNFREEZE ALL MODULES - Fine-Tuning with Small LR (5e-05)
+==================================================
+S2-Epoch 001 | LR: 5.00e-05 | Loss: 0.0562 | Val AUC: 0.9599
+S2-Epoch 002 | LR: 5.00e-05 | Loss: 0.0547 | Val AUC: 0.9758
+S2-Epoch 003 | LR: 5.00e-05 | Loss: 0.0409 | Val AUC: 0.9799
+S2-Epoch 004 | LR: 5.00e-05 | Loss: 0.0510 | Val AUC: 0.9854
+S2-Epoch 005 | LR: 5.00e-05 | Loss: 0.0427 | Val AUC: 0.9841
+S2-Epoch 006 | LR: 5.00e-05 | Loss: 0.0474 | Val AUC: 0.9858
+S2-Epoch 007 | LR: 5.00e-05 | Loss: 0.0520 | Val AUC: 0.9748
+S2-Epoch 008 | LR: 5.00e-05 | Loss: 0.0369 | Val AUC: 0.9825
+S2-Epoch 009 | LR: 5.00e-05 | Loss: 0.0389 | Val AUC: 0.9732
+S2-Epoch 010 | LR: 5.00e-05 | Loss: 0.0303 | Val AUC: 0.9746
+S2-Epoch 011 | LR: 5.00e-05 | Loss: 0.0519 | Val AUC: 0.9740
+S2-Epoch 012 | LR: 5.00e-05 | Loss: 0.0509 | Val AUC: 0.9830
+S2-Epoch 013 | LR: 5.00e-05 | Loss: 0.0361 | Val AUC: 0.9794
+S2-Epoch 014 | LR: 5.00e-05 | Loss: 0.0366 | Val AUC: 0.9742
+S2-Epoch 015 | LR: 2.50e-05 | Loss: 0.0373 | Val AUC: 0.9820
+
+🛑 Early Stopping Triggered! No improvement in Val AUC for 15 epochs.
+   ➤ Ending Training...
+
+============================================================
+🎯 Optimization Finished!
+✅ BEST MODEL (By Validation AUC — Selected Stage: S1, Epoch 21):
+   ➤ Stage 1 Best Val AUC : 0.9868 (Epoch 21)
+   ➤ Stage 2 Best Val AUC : 0.9858 (Epoch 06)
+   ➤ Final Validation AUC : 0.9868
+   ➤ Test AUC             : 0.9816
+   ➤ Test PR-AUC          : 0.9879
+   ➤ Test F1              : 0.9638
+============================================================
+Logs saved to: C:\Users\LEGION\data_projects\GCN-SA-main\GCN-SA-main\gcnsa_hgnn\git-gcnsa-hgnn-fusion\training_logs\inductive\clintox_S42_SP88_tzk8qd7z

@@ -1,0 +1,19 @@
+# Verified Environment:
+#   Python         : 3.11.5
+#   PyTorch        : 2.3.1+cu121 (CUDA 12.1, cuDNN 8.9.7)
+#   NVIDIA Driver  : 546.30 (supports up to CUDA 12.3)
+#
+# To install PyTorch with CUDA 12.1 support (recommended on Windows/Linux GPU):
+#   pip install torch==2.3.1 --index-url https://download.pytorch.org/whl/cu121
+# Then install the remaining dependencies:
+#   pip install -r requirements.txt
+
+torch==2.3.1
+torch-geometric==2.6.1
+rdkit==2024.3.6
+numpy==1.26.4
+pandas==1.5.3
+scikit-learn==1.4.2
+scipy==1.10.1
+tqdm==4.65.0
+tabulate==0.8.10

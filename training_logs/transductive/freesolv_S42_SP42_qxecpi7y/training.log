@@ -1,0 +1,215 @@
+Training logs: C:\Users\LEGION\data_projects\GCN-SA-main\GCN-SA-main\gcnsa_hgnn\git-gcnsa-hgnn-fusion\training_logs\transductive\freesolv_S42_SP42_qxecpi7y
+Using device: cuda | Task: REGRESSION | Dataset: freesolv | Seed: 42 | Split Seed: 42
+
+[1] Loading GCNSA Inter-Molecular Graph...
+[load_data] total nodes read: 642
+[load_data] sample node→labels:
+   node 0 → [-11.01]
+   node 1 → [-4.87]
+   node 2 → [1.83]
+   node 3 → [-5.45]
+   node 4 → [-4.21]
+   node 5 → [-6.27]
+   node 6 → [2.34]
+   node 7 → [-3.92]
+   node 8 → [1.58]
+   node 9 → [-4.62]
+[load_data] label matrix shape will be: (642, 1)
+
+[1.5] Loading Secondary Fingerprints...
+
+[2] Loading HGNN Molecular Hierarchical Graphs...
+
+[2.5] Calculating Target (Y) Normalization Statistics...
+   ➤ Y-Mean: -3.3331 | Y-Std: 3.4304
+
+[3] Initializing Models...
+   ➤ Loading weights for GCNSA...
+   ➤ Loading weights for HGNN...
+
+==================================================
+🚀 STAGE 1: Training FPN and Gated-Bilinear Fusion (Graphs Frozen)
+==================================================
+S1-Epoch 001 | LR: 3.00e-05 | Loss: 0.4814 | Val RMSE: 3.1312
+S1-Epoch 002 | LR: 3.00e-05 | Loss: 0.4821 | Val RMSE: 3.0433
+S1-Epoch 003 | LR: 3.00e-05 | Loss: 0.4575 | Val RMSE: 2.9992
+S1-Epoch 004 | LR: 3.00e-05 | Loss: 0.4235 | Val RMSE: 3.0073
+S1-Epoch 005 | LR: 3.00e-05 | Loss: 0.4138 | Val RMSE: 2.8601
+S1-Epoch 006 | LR: 3.00e-05 | Loss: 0.4770 | Val RMSE: 2.7841
+S1-Epoch 007 | LR: 3.00e-05 | Loss: 0.4705 | Val RMSE: 2.7881
+S1-Epoch 008 | LR: 3.00e-05 | Loss: 0.4271 | Val RMSE: 2.8121
+S1-Epoch 009 | LR: 3.00e-05 | Loss: 0.4413 | Val RMSE: 2.7225
+S1-Epoch 010 | LR: 3.00e-05 | Loss: 0.3948 | Val RMSE: 2.6136
+S1-Epoch 011 | LR: 3.00e-05 | Loss: 0.4431 | Val RMSE: 2.4804
+S1-Epoch 012 | LR: 3.00e-05 | Loss: 0.4706 | Val RMSE: 2.5670
+S1-Epoch 013 | LR: 3.00e-05 | Loss: 0.3832 | Val RMSE: 2.5195
+S1-Epoch 014 | LR: 3.00e-05 | Loss: 0.4324 | Val RMSE: 2.5396
+S1-Epoch 015 | LR: 3.00e-05 | Loss: 0.3706 | Val RMSE: 2.1852
+S1-Epoch 016 | LR: 3.00e-05 | Loss: 0.3739 | Val RMSE: 2.4191
+S1-Epoch 017 | LR: 3.00e-05 | Loss: 0.3770 | Val RMSE: 2.4083
+S1-Epoch 018 | LR: 3.00e-05 | Loss: 0.3583 | Val RMSE: 2.4196
+S1-Epoch 019 | LR: 3.00e-05 | Loss: 0.4544 | Val RMSE: 1.9743
+S1-Epoch 020 | LR: 3.00e-05 | Loss: 0.4357 | Val RMSE: 2.3111
+S1-Epoch 021 | LR: 3.00e-05 | Loss: 0.2721 | Val RMSE: 2.3069
+S1-Epoch 022 | LR: 3.00e-05 | Loss: 0.2974 | Val RMSE: 2.2517
+S1-Epoch 023 | LR: 3.00e-05 | Loss: 0.2777 | Val RMSE: 2.3601
+S1-Epoch 024 | LR: 3.00e-05 | Loss: 0.2924 | Val RMSE: 2.2515
+S1-Epoch 025 | LR: 3.00e-05 | Loss: 0.3098 | Val RMSE: 1.7634
+S1-Epoch 026 | LR: 3.00e-05 | Loss: 0.3503 | Val RMSE: 2.1131
+S1-Epoch 027 | LR: 3.00e-05 | Loss: 0.2770 | Val RMSE: 2.0380
+S1-Epoch 028 | LR: 3.00e-05 | Loss: 0.2803 | Val RMSE: 2.1090
+S1-Epoch 029 | LR: 3.00e-05 | Loss: 0.3344 | Val RMSE: 2.0617
+S1-Epoch 030 | LR: 3.00e-05 | Loss: 0.3416 | Val RMSE: 1.6369
+S1-Epoch 031 | LR: 3.00e-05 | Loss: 0.3715 | Val RMSE: 2.0412
+S1-Epoch 032 | LR: 3.00e-05 | Loss: 0.3914 | Val RMSE: 2.0550
+S1-Epoch 033 | LR: 3.00e-05 | Loss: 0.3486 | Val RMSE: 1.9557
+S1-Epoch 034 | LR: 3.00e-05 | Loss: 0.3500 | Val RMSE: 1.9629
+S1-Epoch 035 | LR: 3.00e-05 | Loss: 0.3098 | Val RMSE: 1.9218
+S1-Epoch 036 | LR: 3.00e-05 | Loss: 0.3231 | Val RMSE: 1.5610
+S1-Epoch 037 | LR: 3.00e-05 | Loss: 0.3718 | Val RMSE: 1.9474
+S1-Epoch 038 | LR: 3.00e-05 | Loss: 0.3651 | Val RMSE: 1.9231
+S1-Epoch 039 | LR: 3.00e-05 | Loss: 0.3299 | Val RMSE: 1.9327
+S1-Epoch 040 | LR: 3.00e-05 | Loss: 0.3235 | Val RMSE: 1.8419
+S1-Epoch 041 | LR: 3.00e-05 | Loss: 0.3107 | Val RMSE: 1.8587
+S1-Epoch 042 | LR: 3.00e-05 | Loss: 0.2825 | Val RMSE: 1.7932
+S1-Epoch 043 | LR: 3.00e-05 | Loss: 0.2341 | Val RMSE: 1.7812
+S1-Epoch 044 | LR: 3.00e-05 | Loss: 0.2740 | Val RMSE: 1.5154
+S1-Epoch 045 | LR: 3.00e-05 | Loss: 0.3073 | Val RMSE: 1.6952
+S1-Epoch 046 | LR: 3.00e-05 | Loss: 0.2398 | Val RMSE: 1.7806
+S1-Epoch 047 | LR: 3.00e-05 | Loss: 0.2127 | Val RMSE: 1.7808
+S1-Epoch 048 | LR: 3.00e-05 | Loss: 0.2395 | Val RMSE: 1.7875
+S1-Epoch 049 | LR: 3.00e-05 | Loss: 0.2540 | Val RMSE: 1.8387
+S1-Epoch 050 | LR: 3.00e-05 | Loss: 0.2461 | Val RMSE: 1.8305
+S1-Epoch 051 | LR: 3.00e-05 | Loss: 0.2668 | Val RMSE: 1.7887
+S1-Epoch 052 | LR: 3.00e-05 | Loss: 0.2592 | Val RMSE: 1.4881
+S1-Epoch 053 | LR: 3.00e-05 | Loss: 0.2744 | Val RMSE: 1.7420
+S1-Epoch 054 | LR: 3.00e-05 | Loss: 0.2118 | Val RMSE: 1.7453
+S1-Epoch 055 | LR: 3.00e-05 | Loss: 0.2491 | Val RMSE: 1.6955
+S1-Epoch 056 | LR: 3.00e-05 | Loss: 0.2541 | Val RMSE: 1.7001
+S1-Epoch 057 | LR: 3.00e-05 | Loss: 0.2617 | Val RMSE: 1.4717
+S1-Epoch 058 | LR: 3.00e-05 | Loss: 0.2951 | Val RMSE: 1.6465
+S1-Epoch 059 | LR: 3.00e-05 | Loss: 0.2855 | Val RMSE: 1.5906
+S1-Epoch 060 | LR: 3.00e-05 | Loss: 0.2220 | Val RMSE: 1.4553
+S1-Epoch 061 | LR: 3.00e-05 | Loss: 0.2385 | Val RMSE: 1.6042
+S1-Epoch 062 | LR: 3.00e-05 | Loss: 0.1598 | Val RMSE: 1.5869
+S1-Epoch 063 | LR: 3.00e-05 | Loss: 0.2387 | Val RMSE: 1.5331
+S1-Epoch 064 | LR: 3.00e-05 | Loss: 0.2199 | Val RMSE: 1.5508
+S1-Epoch 065 | LR: 3.00e-05 | Loss: 0.2225 | Val RMSE: 1.4498
+S1-Epoch 066 | LR: 3.00e-05 | Loss: 0.2060 | Val RMSE: 1.5690
+S1-Epoch 067 | LR: 3.00e-05 | Loss: 0.2139 | Val RMSE: 1.5324
+S1-Epoch 068 | LR: 3.00e-05 | Loss: 0.1959 | Val RMSE: 1.4480
+S1-Epoch 069 | LR: 3.00e-05 | Loss: 0.2025 | Val RMSE: 1.5755
+S1-Epoch 070 | LR: 3.00e-05 | Loss: 0.1968 | Val RMSE: 1.5411
+S1-Epoch 071 | LR: 3.00e-05 | Loss: 0.2430 | Val RMSE: 1.4939
+S1-Epoch 072 | LR: 3.00e-05 | Loss: 0.1919 | Val RMSE: 1.5005
+S1-Epoch 073 | LR: 3.00e-05 | Loss: 0.2180 | Val RMSE: 1.4474
+S1-Epoch 074 | LR: 3.00e-05 | Loss: 0.2210 | Val RMSE: 1.4684
+S1-Epoch 075 | LR: 3.00e-05 | Loss: 0.2254 | Val RMSE: 1.5530
+S1-Epoch 076 | LR: 3.00e-05 | Loss: 0.2055 | Val RMSE: 1.4819
+S1-Epoch 077 | LR: 3.00e-05 | Loss: 0.2057 | Val RMSE: 1.5375
+S1-Epoch 078 | LR: 3.00e-05 | Loss: 0.1864 | Val RMSE: 1.5150
+S1-Epoch 079 | LR: 3.00e-05 | Loss: 0.1797 | Val RMSE: 1.4664
+S1-Epoch 080 | LR: 3.00e-05 | Loss: 0.1810 | Val RMSE: 1.4899
+S1-Epoch 081 | LR: 3.00e-05 | Loss: 0.1504 | Val RMSE: 1.4472
+S1-Epoch 082 | LR: 3.00e-05 | Loss: 0.1272 | Val RMSE: 1.5592
+S1-Epoch 083 | LR: 3.00e-05 | Loss: 0.1596 | Val RMSE: 1.4984
+S1-Epoch 084 | LR: 3.00e-05 | Loss: 0.1860 | Val RMSE: 1.4471
+S1-Epoch 085 | LR: 3.00e-05 | Loss: 0.1705 | Val RMSE: 1.5108
+S1-Epoch 086 | LR: 3.00e-05 | Loss: 0.1778 | Val RMSE: 1.5458
+S1-Epoch 087 | LR: 3.00e-05 | Loss: 0.1854 | Val RMSE: 1.4748
+S1-Epoch 088 | LR: 3.00e-05 | Loss: 0.2034 | Val RMSE: 1.4530
+S1-Epoch 089 | LR: 3.00e-05 | Loss: 0.1747 | Val RMSE: 1.5122
+S1-Epoch 090 | LR: 3.00e-05 | Loss: 0.1841 | Val RMSE: 1.5100
+S1-Epoch 091 | LR: 3.00e-05 | Loss: 0.1469 | Val RMSE: 1.4526
+S1-Epoch 092 | LR: 3.00e-05 | Loss: 0.2086 | Val RMSE: 1.4809
+S1-Epoch 093 | LR: 3.00e-05 | Loss: 0.1925 | Val RMSE: 1.4470
+S1-Epoch 094 | LR: 3.00e-05 | Loss: 0.1438 | Val RMSE: 1.4699
+S1-Epoch 095 | LR: 3.00e-05 | Loss: 0.1569 | Val RMSE: 1.4580
+S1-Epoch 096 | LR: 3.00e-05 | Loss: 0.1554 | Val RMSE: 1.4820
+S1-Epoch 097 | LR: 3.00e-05 | Loss: 0.1794 | Val RMSE: 1.4691
+S1-Epoch 098 | LR: 3.00e-05 | Loss: 0.1880 | Val RMSE: 1.4557
+S1-Epoch 099 | LR: 3.00e-05 | Loss: 0.1849 | Val RMSE: 1.4576
+S1-Epoch 100 | LR: 3.00e-05 | Loss: 0.1746 | Val RMSE: 1.4525
+S1-Epoch 101 | LR: 3.00e-05 | Loss: 0.1687 | Val RMSE: 1.4757
+S1-Epoch 102 | LR: 3.00e-05 | Loss: 0.1636 | Val RMSE: 1.4494
+S1-Epoch 103 | LR: 3.00e-05 | Loss: 0.1333 | Val RMSE: 1.4713
+S1-Epoch 104 | LR: 3.00e-05 | Loss: 0.1469 | Val RMSE: 1.4935
+S1-Epoch 105 | LR: 3.00e-05 | Loss: 0.1781 | Val RMSE: 1.5296
+S1-Epoch 106 | LR: 3.00e-05 | Loss: 0.1761 | Val RMSE: 1.4789
+S1-Epoch 107 | LR: 3.00e-05 | Loss: 0.1669 | Val RMSE: 1.4921
+S1-Epoch 108 | LR: 3.00e-05 | Loss: 0.1586 | Val RMSE: 1.4930
+S1-Epoch 109 | LR: 1.50e-05 | Loss: 0.1298 | Val RMSE: 1.4698
+S1-Epoch 110 | LR: 1.50e-05 | Loss: 0.1196 | Val RMSE: 1.4900
+S1-Epoch 111 | LR: 1.50e-05 | Loss: 0.1161 | Val RMSE: 1.4596
+S1-Epoch 112 | LR: 1.50e-05 | Loss: 0.1557 | Val RMSE: 1.4512
+S1-Epoch 113 | LR: 1.50e-05 | Loss: 0.1365 | Val RMSE: 1.4557
+S1-Epoch 114 | LR: 1.50e-05 | Loss: 0.1427 | Val RMSE: 1.4984
+S1-Epoch 115 | LR: 1.50e-05 | Loss: 0.1498 | Val RMSE: 1.4972
+S1-Epoch 116 | LR: 1.50e-05 | Loss: 0.1476 | Val RMSE: 1.5268
+S1-Epoch 117 | LR: 1.50e-05 | Loss: 0.1170 | Val RMSE: 1.4774
+S1-Epoch 118 | LR: 1.50e-05 | Loss: 0.1166 | Val RMSE: 1.4550
+S1-Epoch 119 | LR: 1.50e-05 | Loss: 0.1306 | Val RMSE: 1.4645
+S1-Epoch 120 | LR: 1.50e-05 | Loss: 0.1348 | Val RMSE: 1.4639
+S1-Epoch 121 | LR: 1.50e-05 | Loss: 0.1076 | Val RMSE: 1.4855
+S1-Epoch 122 | LR: 1.50e-05 | Loss: 0.1063 | Val RMSE: 1.4522
+S1-Epoch 123 | LR: 1.50e-05 | Loss: 0.1127 | Val RMSE: 1.5137
+S1-Epoch 124 | LR: 1.50e-05 | Loss: 0.1127 | Val RMSE: 1.4768
+S1-Epoch 125 | LR: 1.00e-05 | Loss: 0.1225 | Val RMSE: 1.4684
+S1-Epoch 126 | LR: 1.00e-05 | Loss: 0.1106 | Val RMSE: 1.4569
+S1-Epoch 127 | LR: 1.00e-05 | Loss: 0.0906 | Val RMSE: 1.4727
+S1-Epoch 128 | LR: 1.00e-05 | Loss: 0.0888 | Val RMSE: 1.4722
+
+🛑 Early Stopping! No improvement in Val RMSE for 35 epochs.
+
+   ➤ Loading the BEST weights from Stage 1 before Unfreezing...
+
+==================================================
+🚀 STAGE 2: UNFREEZE ALL MODULES - Fine-Tuning with Small LR (5e-06)
+==================================================
+S2-Epoch 001 | LR: 5.00e-06 | Loss: 0.2078 | Val RMSE: 1.4776
+S2-Epoch 002 | LR: 5.00e-06 | Loss: 0.2038 | Val RMSE: 1.4807
+S2-Epoch 003 | LR: 5.00e-06 | Loss: 0.2274 | Val RMSE: 1.4537
+S2-Epoch 004 | LR: 5.00e-06 | Loss: 0.2132 | Val RMSE: 1.4181
+S2-Epoch 005 | LR: 5.00e-06 | Loss: 0.2330 | Val RMSE: 1.4509
+S2-Epoch 006 | LR: 5.00e-06 | Loss: 0.2309 | Val RMSE: 1.4802
+S2-Epoch 007 | LR: 5.00e-06 | Loss: 0.2134 | Val RMSE: 1.4254
+S2-Epoch 008 | LR: 5.00e-06 | Loss: 0.1672 | Val RMSE: 1.4137
+S2-Epoch 009 | LR: 5.00e-06 | Loss: 0.1915 | Val RMSE: 1.4137
+S2-Epoch 010 | LR: 5.00e-06 | Loss: 0.1713 | Val RMSE: 1.4129
+S2-Epoch 011 | LR: 5.00e-06 | Loss: 0.2118 | Val RMSE: 1.4257
+S2-Epoch 012 | LR: 5.00e-06 | Loss: 0.2106 | Val RMSE: 1.4669
+S2-Epoch 013 | LR: 5.00e-06 | Loss: 0.1972 | Val RMSE: 1.4147
+S2-Epoch 014 | LR: 5.00e-06 | Loss: 0.1749 | Val RMSE: 1.4094
+S2-Epoch 015 | LR: 5.00e-06 | Loss: 0.1652 | Val RMSE: 1.4165
+S2-Epoch 016 | LR: 5.00e-06 | Loss: 0.2214 | Val RMSE: 1.4249
+S2-Epoch 017 | LR: 5.00e-06 | Loss: 0.2269 | Val RMSE: 1.4314
+S2-Epoch 018 | LR: 5.00e-06 | Loss: 0.2047 | Val RMSE: 1.4036
+S2-Epoch 019 | LR: 5.00e-06 | Loss: 0.1770 | Val RMSE: 1.4332
+S2-Epoch 020 | LR: 5.00e-06 | Loss: 0.1983 | Val RMSE: 1.4224
+S2-Epoch 021 | LR: 5.00e-06 | Loss: 0.1818 | Val RMSE: 1.4077
+S2-Epoch 022 | LR: 5.00e-06 | Loss: 0.2203 | Val RMSE: 1.4347
+S2-Epoch 023 | LR: 5.00e-06 | Loss: 0.2077 | Val RMSE: 1.4237
+S2-Epoch 024 | LR: 5.00e-06 | Loss: 0.1675 | Val RMSE: 1.4589
+S2-Epoch 025 | LR: 5.00e-06 | Loss: 0.1874 | Val RMSE: 1.4425
+S2-Epoch 026 | LR: 5.00e-06 | Loss: 0.1787 | Val RMSE: 1.4582
+S2-Epoch 027 | LR: 2.50e-06 | Loss: 0.1646 | Val RMSE: 1.4551
+S2-Epoch 028 | LR: 2.50e-06 | Loss: 0.1650 | Val RMSE: 1.4150
+S2-Epoch 029 | LR: 2.50e-06 | Loss: 0.1821 | Val RMSE: 1.4070
+S2-Epoch 030 | LR: 2.50e-06 | Loss: 0.1492 | Val RMSE: 1.4154
+S2-Epoch 031 | LR: 2.50e-06 | Loss: 0.1360 | Val RMSE: 1.4259
+S2-Epoch 032 | LR: 2.50e-06 | Loss: 0.1511 | Val RMSE: 1.4310
+S2-Epoch 033 | LR: 2.50e-06 | Loss: 0.1635 | Val RMSE: 1.4288
+
+🛑 Early Stopping! No improvement in Val RMSE for 15 epochs.
+
+============================================================
+🎯 Optimization Finished!
+✅ BEST MODEL (By Validation RMSE — Selected Stage: S2, Epoch 18):
+   ➤ Stage 1 Best Val RMSE : 1.4470 (Epoch 93)
+   ➤ Stage 2 Best Val RMSE : 1.4036 (Epoch 18)
+   ➤ Final Validation RMSE : 1.4036
+   ➤ Test RMSE             : 1.3671
+   ➤ Test MAE              : 1.0845
+   ➤ Test R2               : 0.8823
+============================================================
+Logs saved to: C:\Users\LEGION\data_projects\GCN-SA-main\GCN-SA-main\gcnsa_hgnn\git-gcnsa-hgnn-fusion\training_logs\transductive\freesolv_S42_SP42_qxecpi7y
